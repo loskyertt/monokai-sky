@@ -3,7 +3,7 @@
   "displayName": "Monokai Sky",
   "publisher": "loskyertt",
   "description": "A customized Monokai-inspired dark theme.",
-  "version": "0.0.4",
+  "version": "0.0.5",
   "repository": {
     "type": "git",
     "url": "https://github.com/loskyertt/monokai-sky.git"
@@ -25,6 +25,11 @@
         "label": "Monokai Sky(Ristretto)",
         "uiTheme": "vs-dark",
         "path": "./themes/Monokai-Ristretto.json"
+      },
+      {
+        "label": "Monokai Sky(Vira)",
+        "uiTheme": "vs-dark",
+        "path": "./themes/Monokai-Vira.json"
       }
     ]
   }
