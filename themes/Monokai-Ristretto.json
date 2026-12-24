@@ -600,7 +600,86 @@
 		"welcomePage.tileHoverBackground": "#5b5353",
 		"widget.shadow": "#191515"
 	},
+	"semanticTokenColors": {
+		"macro": "#A9B665",
+		"function.defaultLibrary": "#948AE3",
+		"method.defaultLibrary": "#948AE3",
+		"builtinType": "#FE640B",
+		"type.template": "#FFAF37",
+		"typeParameter": "#FFAF37",
+		"enumMember": "#FAB387",
+		"variable.constant": "#948AE3 italic",
+		"property.readonly": "#948AE3",
+		"operatorOverload": "#FC618D",
+		"this": "#F5C2E7 italic",
+		"parameter": "#FD9353"
+	},
 	"tokenColors": [
+		{
+			"name": "C++ destructor / operator overload",
+			"scope": [
+				"entity.name.function.definition.special.member.destructor.cpp",
+				"entity.name.type.destructor.cpp",
+				"entity.name.function.definition.special.operator-overload.cpp",
+				"entity.name.scope-resolution.operator-overload.cpp",
+				"keyword.other.operator.overload.cpp",
+				"entity.name.operator.cpp",
+				"entity.name.operator.type.cpp",
+				"entity.name.operator.type.pointer.cpp",
+				"entity.name.operator.type.reference.cpp",
+				"entity.name.operator.type.array.cpp"
+			],
+			"settings": { "foreground": "#FC618D", "fontStyle": "" }
+		},
+		{
+			"name": "C++ template parameter (definition and usage)",
+			"scope": [
+				"entity.name.type.template.cpp",
+				"entity.name.type.class.parameter.cpp",
+				"entity.name.type.struct.parameter.cpp",
+				"entity.name.type.union.parameter.cpp",
+				"entity.name.type.enum.parameter.cpp",
+				"storage.type.template.cpp"
+			],
+			"settings": { "foreground": "#FFAF37", "fontStyle": "" }
+		},
+		{
+			"name": "C++ enum member",
+			"scope": "variable.other.enummember.cpp",
+			"settings": { "foreground": "#FAB387", "fontStyle": "" }
+		},
+		{
+			"name": "C++ this / lambda capture",
+			"scope": [
+				"variable.language.this.cpp",
+				"variable.parameter.capture.cpp"
+			],
+			"settings": { "foreground": "#F5C2E7", "fontStyle": "italic" }
+		},
+		{
+			"name": "C++ preprocessor macro argument / object-like macro",
+			"scope": [
+				"variable.other.macro.argument.cpp",
+				"variable.parameter.preprocessor.cpp"
+			],
+			"settings": { "foreground": "#A9B665", "fontStyle": "" }
+		},
+		{
+			"name": "C++ storage modifiers: virtual/final (declaration context)",
+			"scope": [
+				"storage.type.modifier.virtual.cpp",
+				"storage.type.modifier.final.cpp"
+			],
+			"settings": { "foreground": "#FC618D", "fontStyle": "italic" }
+		},
+		{
+			"name": "C++ pointer / reference declarator (* and &)",
+			"scope": [
+				"storage.modifier.pointer.cpp",
+				"storage.modifier.reference.cpp"
+			],
+			"settings": { "foreground": "#8B888F", "fontStyle": "" }
+		},
 		{
 			"name": "Spectrum default text (TEXT)",
 			"settings": {
