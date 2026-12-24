@@ -3,4 +3,7 @@
 .gitignore
 vsc-extension-quickstart.md
 scripts/**
+tmp/**
+.pi/**
+.claude/**
 *.vsix

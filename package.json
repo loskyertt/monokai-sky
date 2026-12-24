@@ -1,9 +1,9 @@
 {
-  "name": "monokai-sky",
-  "displayName": "Monokai Sky",
+  "name": "loskyertt-monokai-theme",
+  "displayName": "Monokai Sky Theme",
   "publisher": "loskyertt",
   "description": "A customized Monokai-inspired dark theme.",
-  "version": "0.0.5",
+  "version": "0.0.1",
   "icon": "images/icon.png",
   "repository": {
     "type": "git",
